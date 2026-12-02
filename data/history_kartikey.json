@@ -6556,7 +6556,7 @@
       "url": "https://jobs.ashbyhq.com/hims-and-hers/73f8eacf-6dca-4f26-a5a7-2140a50b3fba",
       "title": "Sr Analyst, AI Analytics @ Hims & Hers",
       "company": "Hims And Hers",
-      "first_seen": "2026-11-24T19:10:33.189692",
+      "first_seen": "2026-12-02T05:08:16.397078",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6564,7 +6564,7 @@
       "url": "https://jobs.ashbyhq.com/socure/fed81553-3054-4e81-8d9a-d5e5b3d2702c",
       "title": "Lead Program Manager, AI & Work Transformation @ Socure",
       "company": "Socure",
-      "first_seen": "2026-11-28T16:28:46.092539",
+      "first_seen": "2026-12-02T05:08:16.395807",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6572,7 +6572,7 @@
       "url": "https://jobs.ashbyhq.com/simile/07973a24-ee38-43f1-bf12-6dd79ffd87fc",
       "title": "Analyst, Applied Validations @ Simile",
       "company": "Simile",
-      "first_seen": "2026-11-24T19:10:33.190271",
+      "first_seen": "2026-12-02T05:08:16.397701",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6588,7 +6588,7 @@
       "url": "https://jobs.ashbyhq.com/databook/c813375a-de86-40d6-bb63-f7602f38060e",
       "title": "Director, AI Product Development @ Databook Labs, Inc.",
       "company": "Databook",
-      "first_seen": "2026-11-28T16:28:46.091756",
+      "first_seen": "2026-12-02T05:08:16.396775",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6644,7 +6644,7 @@
       "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
       "title": "Product Manager, Agentic Search @ Exa",
       "company": "Exa",
-      "first_seen": "2026-11-28T16:28:46.091541",
+      "first_seen": "2026-12-02T05:08:16.396151",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6652,7 +6652,7 @@
       "url": "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531",
       "title": "AI GTM Specialist, Model Hub @ Benchling",
       "company": "Benchling",
-      "first_seen": "2026-11-28T16:28:46.091966",
+      "first_seen": "2026-12-02T05:08:16.397376",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6676,7 +6676,7 @@
       "url": "https://jobs.ashbyhq.com/cogent-security/186881f5-4048-4302-90b5-61422b51e9ac",
       "title": "Senior Product Manager, AI Platform @ Cogent Security",
       "company": "Cogent Security",
-      "first_seen": "2026-11-24T19:10:33.190085",
+      "first_seen": "2026-12-02T05:08:16.398022",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6684,7 +6684,7 @@
       "url": "https://boards.greenhouse.io/samsara/jobs/8300773",
       "title": "Director, AI Product Management (GTM) - Remote - US",
       "company": "Samsara",
-      "first_seen": "2026-11-28T16:28:46.091287",
+      "first_seen": "2026-12-02T05:08:16.396433",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6716,12 +6716,20 @@
       "url": "https://jobs.ashbyhq.com/silnahealth.com/61222b3c-70fd-4e80-8903-468d96070833",
       "title": "AI Deployment Analyst @ Silna Health",
       "company": "Silnahealth.Com",
-      "first_seen": "2026-11-28T16:28:46.092919",
+      "first_seen": "2026-12-02T05:08:16.398319",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "d741a20297e0fc09": {
+      "url": "https://jobs.ashbyhq.com/chainalysis-careers/e9e13f59-5ed5-4e6f-be23-d4fcd48e93ac",
+      "title": "Lead Product Manager, Agentic Intelligence Collection",
+      "company": "Chainalysis Careers",
+      "first_seen": "2026-12-02T05:08:16.398622",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     }
   },
-  "last_updated": "2026-11-28T16:28:46.094266",
+  "last_updated": "2026-12-02T05:08:16.400332",
   "metadata": {
     "version": "1.0",
     "description": "Tracks jobs that have been analyzed to avoid duplicates"

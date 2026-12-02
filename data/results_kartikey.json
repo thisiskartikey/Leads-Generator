@@ -1,170 +1,14 @@
 {
   "jobs": [
     {
-      "title": "Director, AI Product Management (GTM) - Remote - US",
-      "company": "Samsara",
-      "location": "N/A",
-      "description": "",
-      "url": "https://boards.greenhouse.io/samsara/jobs/8300773",
-      "source": "greenhouse",
-      "posted_date": "2026-11-28T16:28:25.910418",
-      "scraped_at": "2026-11-28T16:28:25.910435",
-      "search_snippet": "As Director, AI Product Management (GTM), you will own an AI-powered GTM platform that creates a step change in impact, brings in new ways of working, ...",
-      "search_title": "Director, AI Product Management (GTM) - Remote - US",
-      "ai_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "sustainability_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "d1a3d58cb35c5070",
-      "days_old": 0
-    },
-    {
-      "title": "Product Manager, Agentic Search @ Exa",
-      "company": "Exa",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:28:28.150360",
-      "scraped_at": "2026-11-28T16:28:28.150370",
-      "search_snippet": "Product Manager, Agentic Search. Location. San Francisco, California. Employment Type. Full time. Location Type. On ...",
-      "search_title": "Product Manager, Agentic Search @ Exa",
-      "ai_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "sustainability_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "982ceea050f79426",
-      "days_old": 0
-    },
-    {
-      "title": "Director, AI Product Development @ Databook Labs, Inc.",
-      "company": "Databook",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/databook/c813375a-de86-40d6-bb63-f7602f38060e",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:28:30.464347",
-      "scraped_at": "2026-11-28T16:28:30.464358",
-      "search_snippet": "... AI engineering, Data & Insights and GTM AI Strategy & Deployment teams, and lead a team of Agent Builders who configure our agentic workflows and build ...",
-      "search_title": "Director, AI Product Development @ Databook Labs, Inc.",
-      "ai_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "sustainability_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "768345d245f0c3a5",
-      "days_old": 0
-    },
-    {
-      "title": "AI GTM Specialist, Model Hub @ Benchling",
-      "company": "Benchling",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:28:32.807864",
-      "scraped_at": "2026-11-28T16:28:32.807873",
-      "search_snippet": "AI GTM Specialist, Model Hub · Reach out and engage computational biology, data science, and other dry lab leaders at customers · 2-4 years in a technical ...",
-      "search_title": "AI GTM Specialist, Model Hub @ Benchling",
-      "ai_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "sustainability_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "bf6efa40f90f60ec",
-      "days_old": 0
-    },
-    {
-      "title": "Group Product Manager - AI Experience @ n8n",
-      "company": "N8N",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:28:34.918671",
-      "scraped_at": "2026-11-28T16:28:34.918682",
-      "search_snippet": "Group Product Manager - AI Experience. Location. Germany; Albania; Austria; Belgium; Bosnia; Bulgaria; Croatia; Czech Republic; Denmark; Estonia; ...",
-      "search_title": "Group Product Manager - AI Experience @ n8n",
-      "ai_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "sustainability_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "9c91def620400d42",
-      "days_old": 0
-    },
-    {
-      "title": "Technical Program Manager - Frontier AI Data Labeling",
-      "company": "Hippocratic%20Ai",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/hippocratic%20ai/d7077817-c661-4b08-a78a-a8fa602265a5",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:28:37.124617",
-      "scraped_at": "2026-11-28T16:28:37.124628",
-      "search_snippet": "We're hiring a Technical Program Manager to run the human-in-the-loop data labeling engine behind our frontier healthcare AI. That spans audio and conversation ...",
-      "search_title": "Technical Program Manager - Frontier AI Data Labeling",
-      "ai_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "sustainability_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "a4c72d000620ff71",
-      "days_old": 0
-    },
-    {
       "title": "Lead Program Manager, AI & Work Transformation @ Socure",
       "company": "Socure",
       "location": "N/A",
       "description": "",
       "url": "https://jobs.ashbyhq.com/socure/fed81553-3054-4e81-8d9a-d5e5b3d2702c",
       "source": "ashby",
-      "posted_date": "2026-11-28T16:28:39.428432",
-      "scraped_at": "2026-11-28T16:28:39.428441",
+      "posted_date": "2026-12-02T05:07:54.969949",
+      "scraped_at": "2026-12-02T05:07:54.969962",
       "search_snippet": "Familiarity with AI and agentic capabilities and how they affect business, software and data-science workflows. Able to ask useful questions, translate ...",
       "search_title": "Lead Program Manager, AI & Work Transformation @ Socure",
       "ai_analysis": {
@@ -183,16 +27,16 @@
       "days_old": 0
     },
     {
-      "title": "Revenue Strategy & Operations (AI Natives, AI Strategics ...",
-      "company": "Baseten",
+      "title": "Product Manager, Agentic Search @ Exa",
+      "company": "Exa",
       "location": "N/A",
       "description": "",
-      "url": "https://jobs.ashbyhq.com/baseten/9120b805-9b3a-45eb-ba05-9b6890877472",
+      "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
       "source": "ashby",
-      "posted_date": "2026-11-28T16:28:41.646717",
-      "scraped_at": "2026-11-28T16:28:41.646726",
-      "search_snippet": "Apply now to embark on a rewarding journey in shaping the future of AI! If you are a motivated individual with a passion for machine learning and a desire to be ...",
-      "search_title": "Revenue Strategy & Operations (AI Natives, AI Strategics ...",
+      "posted_date": "2026-12-02T05:07:57.204754",
+      "scraped_at": "2026-12-02T05:07:57.204766",
+      "search_snippet": "Product Manager, Agentic Search ; Location. San Francisco, California ; Employment Type. Full time ; Location Type. On-site ; Department. Product ; Compensation.",
+      "search_title": "Product Manager, Agentic Search @ Exa",
       "ai_analysis": {
         "fit_score": 0,
         "category": "Unknown",
@@ -205,7 +49,163 @@
         "justification": "Analysis failed",
         "positioning_advice": "Could not analyze this job"
       },
-      "job_id": "70e178768c852cf4",
+      "job_id": "982ceea050f79426",
+      "days_old": 0
+    },
+    {
+      "title": "Director, AI Product Management (GTM) - Remote - US",
+      "company": "Samsara",
+      "location": "N/A",
+      "description": "",
+      "url": "https://boards.greenhouse.io/samsara/jobs/8300773",
+      "source": "greenhouse",
+      "posted_date": "2026-12-02T05:08:00.284051",
+      "scraped_at": "2026-12-02T05:08:00.284063",
+      "search_snippet": "As Director, AI Product Management (GTM), you will own an AI-powered GTM platform that creates a step change in impact, brings in new ways of working, ...",
+      "search_title": "Director, AI Product Management (GTM) - Remote - US",
+      "ai_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "sustainability_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "d1a3d58cb35c5070",
+      "days_old": 0
+    },
+    {
+      "title": "Director, AI Product Development @ Databook Labs, Inc.",
+      "company": "Databook",
+      "location": "N/A",
+      "description": "",
+      "url": "https://jobs.ashbyhq.com/databook/c813375a-de86-40d6-bb63-f7602f38060e",
+      "source": "ashby",
+      "posted_date": "2026-12-02T05:08:02.703421",
+      "scraped_at": "2026-12-02T05:08:02.703431",
+      "search_snippet": "... AI engineering, Data & Insights and GTM AI Strategy & Deployment teams, and lead a team of Agent Builders who configure our agentic workflows and build ...",
+      "search_title": "Director, AI Product Development @ Databook Labs, Inc.",
+      "ai_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "sustainability_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "768345d245f0c3a5",
+      "days_old": 0
+    },
+    {
+      "title": "Sr Analyst, AI Analytics @ Hims & Hers",
+      "company": "Hims And Hers",
+      "location": "N/A",
+      "description": "",
+      "url": "https://jobs.ashbyhq.com/hims-and-hers/73f8eacf-6dca-4f26-a5a7-2140a50b3fba",
+      "source": "ashby",
+      "posted_date": "2026-12-02T05:08:05.034325",
+      "scraped_at": "2026-12-02T05:08:05.034334",
+      "search_snippet": "Sr Analyst, AI Analytics ; Location. US - Remote ; Employment Type. Full time ; Location Type. Remote ; Department. ANALYTICS & DATA SCIENCE ; Compensation. $120K – ...",
+      "search_title": "Sr Analyst, AI Analytics @ Hims & Hers",
+      "ai_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "sustainability_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "663f079b12d74ffa",
+      "days_old": 0
+    },
+    {
+      "title": "AI GTM Specialist, Model Hub @ Benchling",
+      "company": "Benchling",
+      "location": "N/A",
+      "description": "",
+      "url": "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531",
+      "source": "ashby",
+      "posted_date": "2026-12-02T05:08:07.505616",
+      "scraped_at": "2026-12-02T05:08:07.505626",
+      "search_snippet": "AI GTM Specialist, Model Hub · Reach out and engage computational biology, data science, and other dry lab leaders at customers · 2-4 years in a technical ...",
+      "search_title": "AI GTM Specialist, Model Hub @ Benchling",
+      "ai_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "sustainability_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "bf6efa40f90f60ec",
+      "days_old": 0
+    },
+    {
+      "title": "Analyst, Applied Validations @ Simile",
+      "company": "Simile",
+      "location": "N/A",
+      "description": "",
+      "url": "https://jobs.ashbyhq.com/simile/07973a24-ee38-43f1-bf12-6dd79ffd87fc",
+      "source": "ashby",
+      "posted_date": "2026-12-02T05:08:09.736458",
+      "scraped_at": "2026-12-02T05:08:09.736467",
+      "search_snippet": "Customer-Facing Technical Work: Experience in applied data science, technical consulting, or presenting analytical findings to customers. Compensation & ...",
+      "search_title": "Analyst, Applied Validations @ Simile",
+      "ai_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "sustainability_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "237f72209983227d",
+      "days_old": 0
+    },
+    {
+      "title": "Senior Product Manager, AI Platform @ Cogent Security",
+      "company": "Cogent Security",
+      "location": "N/A",
+      "description": "",
+      "url": "https://jobs.ashbyhq.com/cogent-security/186881f5-4048-4302-90b5-61422b51e9ac",
+      "source": "ashby",
+      "posted_date": "2026-12-02T05:08:11.945151",
+      "scraped_at": "2026-12-02T05:08:11.945162",
+      "search_snippet": "We're hiring a Senior Product Manager, AI Platform to own the platform our AI workforce runs on: the data, context, and tooling our agents use to reason ...",
+      "search_title": "Senior Product Manager, AI Platform @ Cogent Security",
+      "ai_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "sustainability_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "218eacc877a54d4c",
       "days_old": 0
     },
     {
@@ -215,8 +215,8 @@
       "description": "",
       "url": "https://jobs.ashbyhq.com/silnahealth.com/61222b3c-70fd-4e80-8903-468d96070833",
       "source": "ashby",
-      "posted_date": "2026-11-28T16:28:43.842796",
-      "scraped_at": "2026-11-28T16:28:43.842806",
+      "posted_date": "2026-12-02T05:08:14.293643",
+      "scraped_at": "2026-12-02T05:08:14.293653",
       "search_snippet": "This is a great role for a recent graduate with a background in computer science, data science, or a non-technical field who wants to apply those skills in a ...",
       "search_title": "AI Deployment Analyst @ Silna Health",
       "ai_analysis": {
@@ -235,16 +235,16 @@
       "days_old": 0
     },
     {
-      "title": "Senior Strategy & Operations Manager @ Genius AI",
-      "company": "Geniusai",
+      "title": "Lead Product Manager, Agentic Intelligence Collection",
+      "company": "Chainalysis Careers",
       "location": "N/A",
       "description": "",
-      "url": "https://jobs.ashbyhq.com/geniusai/dae6b575-4b03-4e1d-834c-068fe5556e54",
+      "url": "https://jobs.ashbyhq.com/chainalysis-careers/e9e13f59-5ed5-4e6f-be23-d4fcd48e93ac",
       "source": "ashby",
-      "posted_date": "2026-11-28T16:28:46.090724",
-      "scraped_at": "2026-11-28T16:28:46.090734",
-      "search_snippet": "Genius AI may use automated tools, including artificial intelligence and machine learning systems (AI Tools), to assist in evaluating applicants' qualifications ...",
-      "search_title": "Senior Strategy & Operations Manager @ Genius AI",
+      "posted_date": "2026-12-02T05:08:16.395141",
+      "scraped_at": "2026-12-02T05:08:16.395150",
+      "search_snippet": "LEAD PRODUCT MANAGER, AGENTIC INTELLIGENCE COLLECTION Location: Tel Aviv ... A track record of shipping successful AI, ML, LLM, agent-based, or data ...",
+      "search_title": "Lead Product Manager, Agentic Intelligence Collection",
       "ai_analysis": {
         "fit_score": 0,
         "category": "Unknown",
@@ -257,14 +257,14 @@
         "justification": "Analysis failed",
         "positioning_advice": "Could not analyze this job"
       },
-      "job_id": "df2e46e4a3043bdb",
+      "job_id": "d741a20297e0fc09",
       "days_old": 0
     }
   ],
   "metadata": {
     "profile": "kartikey",
     "profile_display_name": "Kartikey",
-    "run_timestamp": "2026-11-28T16:27:44.397051",
+    "run_timestamp": "2026-12-02T05:07:11.506179",
     "trigger_type": "schedule",
     "total_searched": 10,
     "new_jobs_found": 10,

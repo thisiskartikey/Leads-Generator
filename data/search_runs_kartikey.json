@@ -2,41 +2,6 @@
   "profile": "kartikey",
   "runs": [
     {
-      "timestamp": "2026-06-30T10:46:46.264195",
-      "trigger": "schedule",
-      "job_ids": [
-        "5ec6a588f9ec5cdc",
-        "8a6c1f4f302c6b1e",
-        "70e3e036ab08ce80",
-        "f9e4deace3db6498",
-        "b9fa3ed697f02e14",
-        "61153d19c13067cf",
-        "c8bf88e8979a0051",
-        "9228f110c78e7e1b",
-        "cdb17f054ce497bb",
-        "29ef51c6bbd18cb9",
-        "1d84cb1c3fd6800e",
-        "957dd48253163c05",
-        "56d0bb683adaf66f",
-        "cff9020b84d1828f",
-        "6d791249e6f15ada",
-        "23dc1d0317d84f70",
-        "070804a925ce86f4",
-        "bbc5703fe6c61c41",
-        "15469d6758544c91",
-        "a5cf336a59685280",
-        "b02f947e564b1101",
-        "2c25112b6a1adee4",
-        "30e6fe7156a0d446",
-        "23dc1d0317d84f70",
-        "a1ed001521c8e3e4"
-      ],
-      "jobs_in_results": 25,
-      "total_searched": 25,
-      "new_jobs_found": 25,
-      "jobs_analyzed": 25
-    },
-    {
       "timestamp": "2026-07-04T09:57:41.617901",
       "trigger": "schedule",
       "job_ids": [
@@ -884,7 +849,27 @@
       "total_searched": 10,
       "new_jobs_found": 10,
       "jobs_analyzed": 10
+    },
+    {
+      "timestamp": "2026-12-02T05:07:11.506179",
+      "trigger": "schedule",
+      "job_ids": [
+        "d10505edd45bd5ab",
+        "982ceea050f79426",
+        "d1a3d58cb35c5070",
+        "768345d245f0c3a5",
+        "663f079b12d74ffa",
+        "bf6efa40f90f60ec",
+        "237f72209983227d",
+        "218eacc877a54d4c",
+        "158c85a051f21576",
+        "d741a20297e0fc09"
+      ],
+      "jobs_in_results": 10,
+      "total_searched": 10,
+      "new_jobs_found": 10,
+      "jobs_analyzed": 10
     }
   ],
-  "last_updated": "2026-11-28T16:27:44.397051"
+  "last_updated": "2026-12-02T05:07:11.506179"
 }

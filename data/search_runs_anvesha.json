@@ -2,41 +2,6 @@
   "profile": "anvesha",
   "runs": [
     {
-      "timestamp": "2026-07-14T09:45:23.953348",
-      "trigger": "schedule",
-      "job_ids": [
-        "bdc2ddaaf15419d1",
-        "27d2b9f65c11ee50",
-        "bdca65dc3d03b9ca",
-        "12d943dc59876d7b",
-        "374ef3c9234378a7",
-        "4ee29570e67e22b6",
-        "dd4704da9dced025",
-        "6430c496f85e5dc2",
-        "fba38632cd1ff738",
-        "47f0ceedbf14462c",
-        "5f2ecb5765b75ede",
-        "780daa346f6654e8",
-        "3b2b130e1a54a1ee",
-        "7aa91d536f4acf20",
-        "33de2a2533326771",
-        "afc34b1f4de31a27",
-        "b9b6689c84ed4df7",
-        "b10162551502e754",
-        "29dd116b009511f0",
-        "d8863b1debd598c9",
-        "c979fb0fc767c364",
-        "c9abc5208c7612dd",
-        "a2f866ba0f84cb6d",
-        "9c555c99d0daa8a7",
-        "7be091a4aad65cd3"
-      ],
-      "jobs_in_results": 25,
-      "total_searched": 25,
-      "new_jobs_found": 25,
-      "jobs_analyzed": 25
-    },
-    {
       "timestamp": "2026-07-18T09:15:05.279550",
       "trigger": "schedule",
       "job_ids": [
@@ -862,7 +827,27 @@
       "total_searched": 20,
       "new_jobs_found": 20,
       "jobs_analyzed": 19
+    },
+    {
+      "timestamp": "2026-12-02T05:08:16.435434",
+      "trigger": "schedule",
+      "job_ids": [
+        "6c36c095b3385eaa",
+        "e2bedd0e5289af1a",
+        "fa10bb24de8b77a4",
+        "175bac452f3b0705",
+        "db084c7acc65973d",
+        "e88a892dff624ffb",
+        "cc5547b015a136b7",
+        "60771de3445631d3",
+        "fd0bc837597d35df",
+        "f5988b0620fb59f4"
+      ],
+      "jobs_in_results": 10,
+      "total_searched": 10,
+      "new_jobs_found": 10,
+      "jobs_analyzed": 10
     }
   ],
-  "last_updated": "2026-11-28T16:28:46.120373"
+  "last_updated": "2026-12-02T05:08:16.435434"
 }

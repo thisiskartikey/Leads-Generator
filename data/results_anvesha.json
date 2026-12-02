@@ -1,23 +1,43 @@
 {
   "jobs": [
     {
-      "title": "Product Designer, W2 Temp - Friends From The City",
-      "company": "Friends From The City",
+      "title": "Sr. UX Researcher (UXR-2-112026) - Koru UX Design LLP",
+      "company": "Koru",
       "location": "N/A",
       "description": "",
-      "url": "https://apply.workable.com/friends-from-the-city/j/722189C74E",
+      "url": "https://apply.workable.com/koru/j/F87168B90C/",
       "source": "workable",
-      "posted_date": "2026-11-28T16:29:37.599768",
-      "scraped_at": "2026-11-28T16:29:37.599780",
-      "search_snippet": "Job Title: Product Designer - W2 TempLocation: 100% Remote - anywhere in the Continental U.S. ... Product design experience: you have designed and shipped ...",
-      "search_title": "Product Designer, W2 Temp - Friends From The City",
+      "posted_date": "2026-12-02T05:09:05.741690",
+      "scraped_at": "2026-12-02T05:09:05.741700",
+      "search_snippet": "You'll plan and execute end-to-end research studies, work closely with product owners, and help define experiences used by thousands of professionals in the US.",
+      "search_title": "Sr. UX Researcher (UXR-2-112026) - Koru UX Design LLP",
       "anvesha_analysis": {
         "fit_score": 0,
         "category": "Unknown",
         "justification": "Analysis failed",
         "positioning_advice": "Could not analyze this job"
       },
-      "job_id": "664a437a6d056c9f",
+      "job_id": "6c36c095b3385eaa",
+      "days_old": 0
+    },
+    {
+      "title": "Senior Product Designer - Patient Matching @ Rula",
+      "company": "Rula",
+      "location": "N/A",
+      "description": "",
+      "url": "https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f",
+      "source": "ashby",
+      "posted_date": "2026-12-02T05:09:08.032567",
+      "scraped_at": "2026-12-02T05:09:08.032576",
+      "search_snippet": "Senior Product Designer - Patient Matching. Location. Remote - United States. Employment Type. Full time. Location Type. Remote ...",
+      "search_title": "Senior Product Designer - Patient Matching @ Rula",
+      "anvesha_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "e2bedd0e5289af1a",
       "days_old": 0
     },
     {
@@ -27,8 +47,8 @@
       "description": "",
       "url": "https://jobs.workable.com/view/gotjYdSBGqeuNwRYQSSkKw/remote-junior-ux-designer-in-united-states-at-bask-health",
       "source": "workable",
-      "posted_date": "2026-11-28T16:29:39.808466",
-      "scraped_at": "2026-11-28T16:29:39.808473",
+      "posted_date": "2026-12-02T05:09:10.188413",
+      "scraped_at": "2026-12-02T05:09:10.188420",
       "search_snippet": "This is an early-career design role focused on user experience, interaction design ... 1+ years of relevant UX design, interaction design, or product design ...",
       "search_title": "Junior UX Designer | Bask Health",
       "anvesha_analysis": {
@@ -41,54 +61,14 @@
       "days_old": 0
     },
     {
-      "title": "Junior UX Designer - Bask Health",
-      "company": "Bask Health 1",
-      "location": "N/A",
-      "description": "",
-      "url": "https://apply.workable.com/bask-health-1/j/CE3B5E6259",
-      "source": "workable",
-      "posted_date": "2026-11-28T16:29:41.929074",
-      "scraped_at": "2026-11-28T16:29:41.929084",
-      "search_snippet": "Junior UX Designer · 1+ years of relevant UX design, interaction design, or product design experience preferred; internships, freelance projects, and substantial ...",
-      "search_title": "Junior UX Designer - Bask Health",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "6cf8b2f14ed45644",
-      "days_old": 0
-    },
-    {
-      "title": "Senior Product Designer @ WellTheory",
-      "company": "Welltheory",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/welltheory/37de8ad0-ef2a-4ed7-860c-e54ee15d2033",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:29:44.194203",
-      "scraped_at": "2026-11-28T16:29:44.194212",
-      "search_snippet": "... user research on sensitive topics like healthcare to uncover the ... You have 6-10 years of professional experience in product design or user experience.",
-      "search_title": "Senior Product Designer @ WellTheory",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "d9d66833826a7a3d",
-      "days_old": 0
-    },
-    {
       "title": "Product Designer II @ Cherry Technologies, Inc.",
       "company": "Withcherry",
       "location": "N/A",
       "description": "",
       "url": "https://jobs.ashbyhq.com/withcherry/77801017-9df2-4482-9370-890b46f6f4a5",
       "source": "ashby",
-      "posted_date": "2026-11-28T16:29:46.360763",
-      "scraped_at": "2026-11-28T16:29:46.360773",
+      "posted_date": "2026-12-02T05:09:12.609882",
+      "scraped_at": "2026-12-02T05:09:12.609893",
       "search_snippet": "... Product Design & Execution - Own design for well-scoped features and ... Product Designer II. Location. Remote (US). Employment Type. Full time. Location ...",
       "search_title": "Product Designer II @ Cherry Technologies, Inc.",
       "anvesha_analysis": {
@@ -101,14 +81,54 @@
       "days_old": 0
     },
     {
+      "title": "Senior Product Designer, Mobile @ Quo",
+      "company": "Quo",
+      "location": "N/A",
+      "description": "",
+      "url": "https://jobs.ashbyhq.com/quo/e4e88ab4-da1b-4c78-88d4-66f9f69bd44f",
+      "source": "ashby",
+      "posted_date": "2026-12-02T05:09:14.847199",
+      "scraped_at": "2026-12-02T05:09:14.847207",
+      "search_snippet": "Senior Product Designer, Mobile. Location. Remote - United States & Canada. Employment Type. Full time. Location Type.",
+      "search_title": "Senior Product Designer, Mobile @ Quo",
+      "anvesha_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "db084c7acc65973d",
+      "days_old": 0
+    },
+    {
+      "title": "UI/UX Designer - Active TS/SCI with CI Poly",
+      "company": "Ens Solutions",
+      "location": "N/A",
+      "description": "",
+      "url": "https://apply.workable.com/ens-solutions/j/2114C79BE5/",
+      "source": "workable",
+      "posted_date": "2026-12-02T05:09:16.968818",
+      "scraped_at": "2026-12-02T05:09:16.968827",
+      "search_snippet": "Perform as a UI/UX Designer with expertise in human-centered design, interaction design, information architecture, and usability best practices.",
+      "search_title": "UI/UX Designer - Active TS/SCI with CI Poly",
+      "anvesha_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "e88a892dff624ffb",
+      "days_old": 0
+    },
+    {
       "title": "UX Researcher - Bask Health",
       "company": "Bask Health 1",
       "location": "N/A",
       "description": "",
       "url": "https://apply.workable.com/bask-health-1/j/F62A6E101B/",
       "source": "workable",
-      "posted_date": "2026-11-28T16:29:48.475479",
-      "scraped_at": "2026-11-28T16:29:48.475490",
+      "posted_date": "2026-12-02T05:09:19.086302",
+      "scraped_at": "2026-12-02T05:09:19.086314",
       "search_snippet": "UX Researcher · 3+ years of professional experience in UX research, user research, human-computer interaction, or a closely related field. · Portfolio or case ...",
       "search_title": "UX Researcher - Bask Health",
       "anvesha_analysis": {
@@ -121,95 +141,55 @@
       "days_old": 0
     },
     {
-      "title": "UX Design @ MeridianLink",
-      "company": "Meridianlink",
+      "title": "Lead Product Designer, AI @ Pebl",
+      "company": "Pebl",
       "location": "N/A",
       "description": "",
-      "url": "https://jobs.ashbyhq.com/meridianlink/25dcf2ca-aa47-404e-8f68-b6755c86f4bf",
+      "url": "https://jobs.ashbyhq.com/pebl/8dfa7651-ae5e-4fee-9b80-2617659d12ad",
       "source": "ashby",
-      "posted_date": "2026-11-28T16:29:50.736874",
-      "scraped_at": "2026-11-28T16:29:50.736884",
-      "search_snippet": "... interaction design. This role requires ... MeridianLink is seeking a talented UX Designer to join our UX Design team within the Product organization.",
-      "search_title": "UX Design @ MeridianLink",
+      "posted_date": "2026-12-02T05:09:21.317319",
+      "scraped_at": "2026-12-02T05:09:21.317329",
+      "search_snippet": "... us means more than filling a role ... We are seeking an experienced and collaborative Lead Product Designer to join our Product Design team.",
+      "search_title": "Lead Product Designer, AI @ Pebl",
       "anvesha_analysis": {
         "fit_score": 0,
         "category": "Unknown",
         "justification": "Analysis failed",
         "positioning_advice": "Could not analyze this job"
       },
-      "job_id": "6ca2a1271f4a4940",
+      "job_id": "60771de3445631d3",
       "days_old": 0
     },
     {
-      "title": "Staff Product Designer, Family Experience",
-      "company": "A Place For Mom",
+      "title": "Junior UX Designer - Bask Health",
+      "company": "Bask Health 1",
       "location": "N/A",
       "description": "",
-      "url": "https://jobs.ashbyhq.com/a-place-for-mom/b30f8df5-47ec-4653-90c5-171a347c975a",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:29:53.378763",
-      "scraped_at": "2026-11-28T16:29:53.378774",
-      "search_snippet": "We are looking for a Staff Product Designer to own product design for Consumer Experience and help us turn emotionally complex care decisions into clear ...",
-      "search_title": "Staff Product Designer, Family Experience",
+      "url": "https://apply.workable.com/bask-health-1/j/CE3B5E6259/",
+      "source": "workable",
+      "posted_date": "2026-12-02T05:09:23.426096",
+      "scraped_at": "2026-12-02T05:09:23.426111",
+      "search_snippet": "Junior UX Designer · 1+ years of relevant UX design, interaction design, or product design experience preferred; internships, freelance projects, and substantial ...",
+      "search_title": "Junior UX Designer - Bask Health",
       "anvesha_analysis": {
         "fit_score": 0,
         "category": "Unknown",
         "justification": "Analysis failed",
         "positioning_advice": "Could not analyze this job"
       },
-      "job_id": "85423a26e6986a2a",
-      "days_old": 0
-    },
-    {
-      "title": "Lead Product Designer",
-      "company": "Alltrails",
-      "location": "Remote",
-      "description": "",
-      "url": "https://jobs.lever.co/alltrails/94bad835-d7a3-4c41-b159-ee63f4818e01",
-      "source": "lever",
-      "posted_date": "2026-11-28T16:29:55.633194",
-      "scraped_at": "2026-11-28T16:29:55.633210",
-      "search_snippet": "Lead Product Designer. Remote. Product Design – Design /. Full-time /. Hybrid. Apply for this job.",
-      "search_title": "AllTrails - Lead Product Designer",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "188fe3f1a4f3b272",
-      "days_old": 0
-    },
-    {
-      "title": "Senior Product Designer - Patient Matching @ Rula",
-      "company": "Rula",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:29:57.736593",
-      "scraped_at": "2026-11-28T16:29:57.736602",
-      "search_snippet": "Senior Product Designer - Patient Matching. Location. Remote - United States. Employment Type. Full time. Location Type. Remote ...",
-      "search_title": "Senior Product Designer - Patient Matching @ Rula",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "e2bedd0e5289af1a",
+      "job_id": "fd0bc837597d35df",
       "days_old": 0
     },
     {
       "title": "Senior Product Designer",
       "company": "Airalo",
-      "location": "United Kingdom /Spain",
+      "location": "Spain /Madrid /Barcelona /Malaga /Valencia",
       "description": "",
-      "url": "https://jobs.lever.co/airalo/f238e932-7dd9-4508-8790-e26a3563b13e/?utm_source=ProductJobsAnywhere",
+      "url": "https://jobs.lever.co/airalo/7ac0ed1c-0cce-4719-8283-4d85ab7c7173",
       "source": "lever",
-      "posted_date": "2026-11-28T16:29:59.896950",
-      "scraped_at": "2026-11-28T16:29:59.896968",
-      "search_snippet": "Senior Product Designer. United Kingdom / Spain. Product – User Experience /. Full-Time /. Remote. Apply for this job. Help Us Build The Future of Travel. At ...",
+      "posted_date": "2026-12-02T05:09:25.641432",
+      "scraped_at": "2026-12-02T05:09:25.641450",
+      "search_snippet": "Senior Product Designer. Spain / Madrid / Barcelona / Malaga / Valencia. Product – User Experience /. Full-Time /. Remote. Apply for this job. Help Us Build The ...",
       "search_title": "Senior Product Designer - Airalo",
       "anvesha_analysis": {
         "fit_score": 0,
@@ -217,178 +197,18 @@
         "justification": "Analysis failed",
         "positioning_advice": "Could not analyze this job"
       },
-      "job_id": "31f6012b63781bf8",
-      "days_old": 0
-    },
-    {
-      "title": "Staff Product Designer - AI Products @ Kraken",
-      "company": "Kraken.Com",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/kraken.com/c41dff23-f502-42a7-a17e-5c8f759e7905",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:30:02.090396",
-      "scraped_at": "2026-11-28T16:30:02.090405",
-      "search_snippet": "... us to lead Product Design for the building of elite AI products, end ... user research and use customer insights, data and experimentation to ...",
-      "search_title": "Staff Product Designer - AI Products @ Kraken",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "ef4f4d34a0f5ac83",
-      "days_old": 0
-    },
-    {
-      "title": "Staff Product Designer, Family Experience",
-      "company": "A Place For Mom",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/a-place-for-mom/b30f8df5-47ec-4653-90c5-171a347c975a",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:30:04.112087",
-      "scraped_at": "2026-11-28T16:30:04.112097",
-      "search_snippet": "We are looking for a Staff Product Designer to own product design for Consumer Experience and help us turn emotionally complex care decisions into clear ...",
-      "search_title": "Staff Product Designer, Family Experience",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "85423a26e6986a2a",
-      "days_old": 0
-    },
-    {
-      "title": "Lead Product Designer",
-      "company": "Alltrails",
-      "location": "Remote",
-      "description": "",
-      "url": "https://jobs.lever.co/alltrails/94bad835-d7a3-4c41-b159-ee63f4818e01",
-      "source": "lever",
-      "posted_date": "2026-11-28T16:30:11.720535",
-      "scraped_at": "2026-11-28T16:30:11.720553",
-      "search_snippet": "Lead Product Designer. Remote. Product Design – Design /. Full-time /. Hybrid. Apply for this job.",
-      "search_title": "AllTrails - Lead Product Designer",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "188fe3f1a4f3b272",
-      "days_old": 0
-    },
-    {
-      "title": "Senior Product Designer - Patient Matching @ Rula",
-      "company": "Rula",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:30:13.744703",
-      "scraped_at": "2026-11-28T16:30:13.744712",
-      "search_snippet": "Senior Product Designer - Patient Matching. Location. Remote - United States. Employment Type. Full time. Location Type. Remote ...",
-      "search_title": "Senior Product Designer - Patient Matching @ Rula",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "e2bedd0e5289af1a",
-      "days_old": 0
-    },
-    {
-      "title": "Product Designer, W2 Temp - Friends From The City",
-      "company": "Friends From The City",
-      "location": "N/A",
-      "description": "",
-      "url": "https://apply.workable.com/friends-from-the-city/j/722189C74E",
-      "source": "workable",
-      "posted_date": "2026-11-28T16:30:15.862075",
-      "scraped_at": "2026-11-28T16:30:15.862087",
-      "search_snippet": "Job Title: Product Designer - W2 TempLocation: 100% Remote - anywhere in the Continental U.S. ... Product design experience: you have designed and shipped ...",
-      "search_title": "Product Designer, W2 Temp - Friends From The City",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "664a437a6d056c9f",
-      "days_old": 0
-    },
-    {
-      "title": "Product Designer @ Top Hat",
-      "company": "Top Hat",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/top-hat/82680880-ca74-4a8b-986b-14107c73073b",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:30:17.949330",
-      "scraped_at": "2026-11-28T16:30:17.949341",
-      "search_snippet": "About you: You have between 2-4 years of experience working as a product designer (or UX Designer, etc.) at a tech company.",
-      "search_title": "Product Designer @ Top Hat",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "dc0c7840425c1621",
-      "days_old": 0
-    },
-    {
-      "title": "Product Designer, UX & Customer Journey - Valis",
-      "company": "Valis",
-      "location": "N/A",
-      "description": "",
-      "url": "https://apply.workable.com/valis/j/7D5F4BFFC5/",
-      "source": "workable",
-      "posted_date": "2026-11-28T16:30:20.101036",
-      "scraped_at": "2026-11-28T16:30:20.101046",
-      "search_snippet": "7+ years in product design, including 3+ years owning the experience of a ... This website uses cookies to improve user's experience, personalise ads and analyse ...",
-      "search_title": "Product Designer, UX & Customer Journey - Valis",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "0bc257fb8cf3d370",
-      "days_old": 0
-    },
-    {
-      "title": "Senior Product Designer - Growth @ SurveyMonkey",
-      "company": "Surveymonkey",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/surveymonkey/9d0999ff-80ee-4b4b-8ded-75fc4794be22",
-      "source": "ashby",
-      "posted_date": "2026-11-28T16:30:22.346808",
-      "scraped_at": "2026-11-28T16:30:22.346819",
-      "search_snippet": "Senior Product Designer - Growth. Location. US - Remote. Employment Type. Full time. Location Type. Remote ...",
-      "search_title": "Senior Product Designer - Growth @ SurveyMonkey",
-      "anvesha_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "4b4872db4e710ee9",
+      "job_id": "f5988b0620fb59f4",
       "days_old": 0
     }
   ],
   "metadata": {
     "profile": "anvesha",
     "profile_display_name": "Anvesha",
-    "run_timestamp": "2026-11-28T16:28:46.120373",
+    "run_timestamp": "2026-12-02T05:08:16.435434",
     "trigger_type": "schedule",
-    "total_searched": 20,
-    "new_jobs_found": 20,
-    "jobs_analyzed": 19,
+    "total_searched": 10,
+    "new_jobs_found": 10,
+    "jobs_analyzed": 10,
     "jobs_skipped": 0,
     "jobs_location_filtered": 0
   }
