@@ -6556,7 +6556,7 @@
       "url": "https://jobs.ashbyhq.com/hims-and-hers/73f8eacf-6dca-4f26-a5a7-2140a50b3fba",
       "title": "Sr Analyst, AI Analytics @ Hims & Hers",
       "company": "Hims And Hers",
-      "first_seen": "2026-12-02T05:08:16.397078",
+      "first_seen": "2026-12-05T16:40:41.973067",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6564,7 +6564,7 @@
       "url": "https://jobs.ashbyhq.com/socure/fed81553-3054-4e81-8d9a-d5e5b3d2702c",
       "title": "Lead Program Manager, AI & Work Transformation @ Socure",
       "company": "Socure",
-      "first_seen": "2026-12-02T05:08:16.395807",
+      "first_seen": "2026-12-05T16:40:41.973657",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6588,7 +6588,7 @@
       "url": "https://jobs.ashbyhq.com/databook/c813375a-de86-40d6-bb63-f7602f38060e",
       "title": "Director, AI Product Development @ Databook Labs, Inc.",
       "company": "Databook",
-      "first_seen": "2026-12-02T05:08:16.396775",
+      "first_seen": "2026-12-05T16:40:41.973346",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6644,7 +6644,7 @@
       "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
       "title": "Product Manager, Agentic Search @ Exa",
       "company": "Exa",
-      "first_seen": "2026-12-02T05:08:16.396151",
+      "first_seen": "2026-12-05T16:40:41.972734",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6652,7 +6652,7 @@
       "url": "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531",
       "title": "AI GTM Specialist, Model Hub @ Benchling",
       "company": "Benchling",
-      "first_seen": "2026-12-02T05:08:16.397376",
+      "first_seen": "2026-12-05T16:40:41.974303",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6676,7 +6676,7 @@
       "url": "https://jobs.ashbyhq.com/cogent-security/186881f5-4048-4302-90b5-61422b51e9ac",
       "title": "Senior Product Manager, AI Platform @ Cogent Security",
       "company": "Cogent Security",
-      "first_seen": "2026-12-02T05:08:16.398022",
+      "first_seen": "2026-12-05T16:40:41.975220",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6716,7 +6716,7 @@
       "url": "https://jobs.ashbyhq.com/silnahealth.com/61222b3c-70fd-4e80-8903-468d96070833",
       "title": "AI Deployment Analyst @ Silna Health",
       "company": "Silnahealth.Com",
-      "first_seen": "2026-12-02T05:08:16.398319",
+      "first_seen": "2026-12-05T16:40:41.973888",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6727,9 +6727,33 @@
       "first_seen": "2026-12-02T05:08:16.398622",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
+    },
+    "595768e7e24c3c14": {
+      "url": "https://jobs.ashbyhq.com/workshop-hiring/479fa438-531c-403d-9f4b-e61886e6b9ea",
+      "title": "Technical Product Manager, Pedagogy & AI Quality",
+      "company": "Workshop Hiring",
+      "first_seen": "2026-12-05T16:40:41.974095",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "390a88b71ce85ce6": {
+      "url": "https://jobs.ashbyhq.com/deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4",
+      "title": "People AI Operations Specialist @ Deepgram - Jobs",
+      "company": "Deepgram",
+      "first_seen": "2026-12-05T16:40:41.974561",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "4d6e6c1c4a09554d": {
+      "url": "https://jobs.ashbyhq.com/Lambda/f6c6a1f1-e4df-4c57-9257-a9b14b26f806",
+      "title": "Technical Program Manager - AI Infrastructure NPI",
+      "company": "Lambda",
+      "first_seen": "2026-12-05T16:40:41.974875",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
     }
   },
-  "last_updated": "2026-12-02T05:08:16.400332",
+  "last_updated": "2026-12-05T16:40:41.976673",
   "metadata": {
     "version": "1.0",
     "description": "Tracks jobs that have been analyzed to avoid duplicates"
