@@ -6556,7 +6556,7 @@
       "url": "https://jobs.ashbyhq.com/hims-and-hers/73f8eacf-6dca-4f26-a5a7-2140a50b3fba",
       "title": "Sr Analyst, AI Analytics @ Hims & Hers",
       "company": "Hims And Hers",
-      "first_seen": "2026-12-05T16:40:41.973067",
+      "first_seen": "2026-12-08T19:53:25.945285",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6564,7 +6564,7 @@
       "url": "https://jobs.ashbyhq.com/socure/fed81553-3054-4e81-8d9a-d5e5b3d2702c",
       "title": "Lead Program Manager, AI & Work Transformation @ Socure",
       "company": "Socure",
-      "first_seen": "2026-12-05T16:40:41.973657",
+      "first_seen": "2026-12-08T19:53:25.945879",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6588,7 +6588,7 @@
       "url": "https://jobs.ashbyhq.com/databook/c813375a-de86-40d6-bb63-f7602f38060e",
       "title": "Director, AI Product Development @ Databook Labs, Inc.",
       "company": "Databook",
-      "first_seen": "2026-12-05T16:40:41.973346",
+      "first_seen": "2026-12-08T19:53:25.945600",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6644,7 +6644,7 @@
       "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
       "title": "Product Manager, Agentic Search @ Exa",
       "company": "Exa",
-      "first_seen": "2026-12-05T16:40:41.972734",
+      "first_seen": "2026-12-08T19:53:25.944984",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6652,7 +6652,7 @@
       "url": "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531",
       "title": "AI GTM Specialist, Model Hub @ Benchling",
       "company": "Benchling",
-      "first_seen": "2026-12-05T16:40:41.974303",
+      "first_seen": "2026-12-08T19:53:25.946843",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6668,7 +6668,7 @@
       "url": "https://jobs.ashbyhq.com/geniusai/dae6b575-4b03-4e1d-834c-068fe5556e54",
       "title": "Senior Strategy & Operations Manager @ Genius AI",
       "company": "Geniusai",
-      "first_seen": "2026-11-28T16:28:46.093098",
+      "first_seen": "2026-12-08T19:53:25.946562",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6740,7 +6740,7 @@
       "url": "https://jobs.ashbyhq.com/deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4",
       "title": "People AI Operations Specialist @ Deepgram - Jobs",
       "company": "Deepgram",
-      "first_seen": "2026-12-05T16:40:41.974561",
+      "first_seen": "2026-12-08T19:53:25.947038",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6751,9 +6751,25 @@
       "first_seen": "2026-12-05T16:40:41.974875",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
+    },
+    "c73286f48a65044d": {
+      "url": "https://jobs.ashbyhq.com/opusclip/c4c13f35-a7cd-44de-ac6d-54ead646b860",
+      "title": "AI Product Manager @ OpusClip",
+      "company": "Opusclip",
+      "first_seen": "2026-12-08T19:53:25.946089",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "cf8e7af177a5df2e": {
+      "url": "https://jobs.ashbyhq.com/headway/c5f68842-aa42-40be-b99c-0f6936a66f3a",
+      "title": "Staff Product Manager, AI Platform @ Headway",
+      "company": "Headway",
+      "first_seen": "2026-12-08T19:53:25.946286",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
     }
   },
-  "last_updated": "2026-12-05T16:40:41.976673",
+  "last_updated": "2026-12-08T19:53:25.948199",
   "metadata": {
     "version": "1.0",
     "description": "Tracks jobs that have been analyzed to avoid duplicates"

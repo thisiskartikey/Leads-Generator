@@ -7,8 +7,8 @@
       "description": "",
       "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
       "source": "ashby",
-      "posted_date": "2026-12-05T16:40:22.074450",
-      "scraped_at": "2026-12-05T16:40:22.074464",
+      "posted_date": "2026-12-08T19:53:02.689202",
+      "scraped_at": "2026-12-08T19:53:02.689215",
       "search_snippet": "Product Manager, Agentic Search ; Location. San Francisco, California ; Employment Type. Full time ; Location Type. On-site ; Department. Product ; Compensation.",
       "search_title": "Product Manager, Agentic Search @ Exa",
       "ai_analysis": {
@@ -33,9 +33,9 @@
       "description": "",
       "url": "https://jobs.ashbyhq.com/hims-and-hers/73f8eacf-6dca-4f26-a5a7-2140a50b3fba",
       "source": "ashby",
-      "posted_date": "2026-12-05T16:40:24.138788",
-      "scraped_at": "2026-12-05T16:40:24.138800",
-      "search_snippet": "Sr Analyst, AI Analytics ; Location. US - Remote ; Employment Type. Full time ; Location Type. Remote ; Department. ANALYTICS & DATA SCIENCE ; Compensation. $120K – ...",
+      "posted_date": "2026-12-08T19:53:04.907214",
+      "scraped_at": "2026-12-08T19:53:04.907228",
+      "search_snippet": "Experimentation: 3+ years of experience designing, executing, and analyzing A/B tests, ideally including tests on AI/ML-driven product experiences. Data ...",
       "search_title": "Sr Analyst, AI Analytics @ Hims & Hers",
       "ai_analysis": {
         "fit_score": 0,
@@ -59,8 +59,8 @@
       "description": "",
       "url": "https://jobs.ashbyhq.com/databook/c813375a-de86-40d6-bb63-f7602f38060e",
       "source": "ashby",
-      "posted_date": "2026-12-05T16:40:26.365464",
-      "scraped_at": "2026-12-05T16:40:26.365480",
+      "posted_date": "2026-12-08T19:53:07.211666",
+      "scraped_at": "2026-12-08T19:53:07.211677",
       "search_snippet": "... AI engineering, Data & Insights and GTM AI Strategy & Deployment teams, and lead a team of Agent Builders who configure our agentic workflows and build ...",
       "search_title": "Director, AI Product Development @ Databook Labs, Inc.",
       "ai_analysis": {
@@ -85,8 +85,8 @@
       "description": "",
       "url": "https://jobs.ashbyhq.com/socure/fed81553-3054-4e81-8d9a-d5e5b3d2702c",
       "source": "ashby",
-      "posted_date": "2026-12-05T16:40:28.426097",
-      "scraped_at": "2026-12-05T16:40:28.426106",
+      "posted_date": "2026-12-08T19:53:09.228257",
+      "scraped_at": "2026-12-08T19:53:09.228266",
       "search_snippet": "Familiarity with AI and agentic capabilities and how they affect business, software and data-science workflows. Able to ask useful questions, translate ...",
       "search_title": "Lead Program Manager, AI & Work Transformation @ Socure",
       "ai_analysis": {
@@ -105,16 +105,16 @@
       "days_old": 0
     },
     {
-      "title": "AI Deployment Analyst @ Silna Health",
-      "company": "Silnahealth.Com",
+      "title": "AI Product Manager @ OpusClip",
+      "company": "Opusclip",
       "location": "N/A",
       "description": "",
-      "url": "https://jobs.ashbyhq.com/silnahealth.com/61222b3c-70fd-4e80-8903-468d96070833",
+      "url": "https://jobs.ashbyhq.com/opusclip/c4c13f35-a7cd-44de-ac6d-54ead646b860",
       "source": "ashby",
-      "posted_date": "2026-12-05T16:40:30.595940",
-      "scraped_at": "2026-12-05T16:40:30.595950",
-      "search_snippet": "This is a great role for a recent graduate with a background in computer science, data science, or a non-technical field who wants to apply those skills in a ...",
-      "search_title": "AI Deployment Analyst @ Silna Health",
+      "posted_date": "2026-12-08T19:53:11.587232",
+      "scraped_at": "2026-12-08T19:53:11.587241",
+      "search_snippet": "Technical AI/ML and Product Management Experience: 5+ years of combined relevant experience in technical AI/ML and product management, including meaningful ...",
+      "search_title": "AI Product Manager @ OpusClip",
       "ai_analysis": {
         "fit_score": 0,
         "category": "Unknown",
@@ -127,20 +127,20 @@
         "justification": "Analysis failed",
         "positioning_advice": "Could not analyze this job"
       },
-      "job_id": "158c85a051f21576",
+      "job_id": "c73286f48a65044d",
       "days_old": 0
     },
     {
-      "title": "Technical Product Manager, Pedagogy & AI Quality",
-      "company": "Workshop Hiring",
+      "title": "Staff Product Manager, AI Platform @ Headway",
+      "company": "Headway",
       "location": "N/A",
       "description": "",
-      "url": "https://jobs.ashbyhq.com/workshop-hiring/479fa438-531c-403d-9f4b-e61886e6b9ea",
+      "url": "https://jobs.ashbyhq.com/headway/c5f68842-aa42-40be-b99c-0f6936a66f3a",
       "source": "ashby",
-      "posted_date": "2026-12-05T16:40:32.778902",
-      "scraped_at": "2026-12-05T16:40:32.778913",
-      "search_snippet": "Join Medley Learning as a Technical Product Manager, combining pedagogy and AI expertise to shape reading and writing supports for multilingual learners and ...",
-      "search_title": "Technical Product Manager, Pedagogy & AI Quality",
+      "posted_date": "2026-12-08T19:53:13.986157",
+      "scraped_at": "2026-12-08T19:53:13.986167",
+      "search_snippet": "You will be Headway's first AI Platform product manager. Your mission: build the AI platform that makes every Headwegian an AI-native employee. In Q1 2026 ...",
+      "search_title": "Staff Product Manager, AI Platform @ Headway",
       "ai_analysis": {
         "fit_score": 0,
         "category": "Unknown",
@@ -153,7 +153,33 @@
         "justification": "Analysis failed",
         "positioning_advice": "Could not analyze this job"
       },
-      "job_id": "595768e7e24c3c14",
+      "job_id": "cf8e7af177a5df2e",
+      "days_old": 0
+    },
+    {
+      "title": "Senior Strategy & Operations Manager @ Genius AI",
+      "company": "Geniusai",
+      "location": "N/A",
+      "description": "",
+      "url": "https://jobs.ashbyhq.com/geniusai/dae6b575-4b03-4e1d-834c-068fe5556e54",
+      "source": "ashby",
+      "posted_date": "2026-12-08T19:53:16.200208",
+      "scraped_at": "2026-12-08T19:53:16.200218",
+      "search_snippet": "Genius AI may use automated tools, including artificial intelligence and machine learning systems (AI Tools), to assist in evaluating applicants' qualifications ...",
+      "search_title": "Senior Strategy & Operations Manager @ Genius AI",
+      "ai_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "sustainability_analysis": {
+        "fit_score": 0,
+        "category": "Unknown",
+        "justification": "Analysis failed",
+        "positioning_advice": "Could not analyze this job"
+      },
+      "job_id": "df2e46e4a3043bdb",
       "days_old": 0
     },
     {
@@ -163,8 +189,8 @@
       "description": "",
       "url": "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531",
       "source": "ashby",
-      "posted_date": "2026-12-05T16:40:35.237396",
-      "scraped_at": "2026-12-05T16:40:35.237405",
+      "posted_date": "2026-12-08T19:53:18.663043",
+      "scraped_at": "2026-12-08T19:53:18.663054",
       "search_snippet": "AI GTM Specialist, Model Hub · Reach out and engage computational biology, data science, and other dry lab leaders at customers · 2-4 years in a technical ...",
       "search_title": "AI GTM Specialist, Model Hub @ Benchling",
       "ai_analysis": {
@@ -189,8 +215,8 @@
       "description": "",
       "url": "https://jobs.ashbyhq.com/deepgram/dbf72159-6a8f-4825-ae7c-124cfda76de4",
       "source": "ashby",
-      "posted_date": "2026-12-05T16:40:37.553466",
-      "scraped_at": "2026-12-05T16:40:37.553475",
+      "posted_date": "2026-12-08T19:53:20.861559",
+      "scraped_at": "2026-12-08T19:53:20.861569",
       "search_snippet": "We're looking for a technically strong, AI-native builder to partner directly with our Director of People Operations to identify, design, build, and maintain AI ...",
       "search_title": "People AI Operations Specialist @ Deepgram - Jobs",
       "ai_analysis": {
@@ -207,68 +233,16 @@
       },
       "job_id": "390a88b71ce85ce6",
       "days_old": 0
-    },
-    {
-      "title": "Technical Program Manager - AI Infrastructure NPI",
-      "company": "Lambda",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/Lambda/f6c6a1f1-e4df-4c57-9257-a9b14b26f806",
-      "source": "ashby",
-      "posted_date": "2026-12-05T16:40:39.618744",
-      "scraped_at": "2026-12-05T16:40:39.618753",
-      "search_snippet": "Lambda is seeking a Technical Program Manager to help run New Product Introduction (NPI) for new GPU, server, networking, storage and liquid cooling platforms.",
-      "search_title": "Technical Program Manager - AI Infrastructure NPI",
-      "ai_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "sustainability_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "4d6e6c1c4a09554d",
-      "days_old": 0
-    },
-    {
-      "title": "Senior Product Manager, AI Platform @ Cogent Security",
-      "company": "Cogent Security",
-      "location": "N/A",
-      "description": "",
-      "url": "https://jobs.ashbyhq.com/cogent-security/186881f5-4048-4302-90b5-61422b51e9ac",
-      "source": "ashby",
-      "posted_date": "2026-12-05T16:40:41.972036",
-      "scraped_at": "2026-12-05T16:40:41.972047",
-      "search_snippet": "We're hiring a Senior Product Manager, AI Platform to own the platform our AI workforce runs on: the data, context, and tooling our agents use to reason ...",
-      "search_title": "Senior Product Manager, AI Platform @ Cogent Security",
-      "ai_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "sustainability_analysis": {
-        "fit_score": 0,
-        "category": "Unknown",
-        "justification": "Analysis failed",
-        "positioning_advice": "Could not analyze this job"
-      },
-      "job_id": "218eacc877a54d4c",
-      "days_old": 0
     }
   ],
   "metadata": {
     "profile": "kartikey",
     "profile_display_name": "Kartikey",
-    "run_timestamp": "2026-12-05T16:39:30.607418",
+    "run_timestamp": "2026-12-08T19:51:42.679164",
     "trigger_type": "schedule",
     "total_searched": 10,
     "new_jobs_found": 10,
-    "jobs_analyzed": 10,
+    "jobs_analyzed": 9,
     "jobs_skipped": 0,
     "jobs_location_filtered": 0
   }
