@@ -6644,7 +6644,7 @@
       "url": "https://jobs.ashbyhq.com/exa/fd65f37b-2111-4512-bb4b-3a211d487321",
       "title": "Product Manager, Agentic Search @ Exa",
       "company": "Exa",
-      "first_seen": "2026-12-08T19:53:25.944984",
+      "first_seen": "2026-12-12T23:29:45.995641",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6652,7 +6652,7 @@
       "url": "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531",
       "title": "AI GTM Specialist, Model Hub @ Benchling",
       "company": "Benchling",
-      "first_seen": "2026-12-08T19:53:25.946843",
+      "first_seen": "2026-12-12T23:29:45.996293",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6676,7 +6676,7 @@
       "url": "https://jobs.ashbyhq.com/cogent-security/186881f5-4048-4302-90b5-61422b51e9ac",
       "title": "Senior Product Manager, AI Platform @ Cogent Security",
       "company": "Cogent Security",
-      "first_seen": "2026-12-05T16:40:41.975220",
+      "first_seen": "2026-12-12T23:29:45.996593",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6692,7 +6692,7 @@
       "url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
       "title": "Group Product Manager - AI Experience @ n8n",
       "company": "N8N",
-      "first_seen": "2026-11-28T16:28:46.092155",
+      "first_seen": "2026-12-12T23:29:45.995990",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6767,9 +6767,129 @@
       "first_seen": "2026-12-08T19:53:25.946286",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
+    },
+    "4b37d672e135bfdc": {
+      "url": "https://jobs.ashbyhq.com/g2/1efe638d-32bf-4800-9175-90a20704030c",
+      "title": "Director of AI/ML Platform @ G2",
+      "company": "G2",
+      "first_seen": "2026-12-12T23:29:45.996900",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "a0a9356df4d62b52": {
+      "url": "https://jobs.ashbyhq.com/handshake/685baba1-d855-4d54-8d1e-f0dde9dfc845",
+      "title": "Staff Product Manager, Handshake AI",
+      "company": "Handshake",
+      "first_seen": "2026-12-12T23:29:45.997189",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "d051e82c5d6b1497": {
+      "url": "https://jobs.ashbyhq.com/emerald-ai/bac4e14d-2680-455b-a40f-de27d4295ca9",
+      "title": "Senior Technical Program Manager, AI Cloud Services",
+      "company": "Emerald Ai",
+      "first_seen": "2026-12-12T23:29:45.997472",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "d2a358d049461880": {
+      "url": "https://jobs.ashbyhq.com/lilt-corporate/6b604904-a44a-4ff1-8670-212cac109f65",
+      "title": "Director of Delivery, Applied AI @ LILT",
+      "company": "Lilt Corporate",
+      "first_seen": "2026-12-12T23:29:45.997766",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "5c38d512f23a6ef3": {
+      "url": "https://jobs.ashbyhq.com/Replicant/2eb03584-5172-4972-8223-d804f820a4d9",
+      "title": "Staff Product Manager @ Replicant",
+      "company": "Replicant",
+      "first_seen": "2026-12-12T23:29:45.998098",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "ed3bd5a0c747ebb2": {
+      "url": "https://jobs.ashbyhq.com/gc-ai/a72e80af-4799-4409-b0e4-1a22602345fd",
+      "title": "GC AI - Workplace Specialist (Contract)",
+      "company": "Gc Ai",
+      "first_seen": "2026-12-12T23:29:45.998399",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "1bc24abba2e027f8": {
+      "url": "https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
+      "title": "Risk Discovery Analyst, Agentic Risks @ OpenAI",
+      "company": "Openai",
+      "first_seen": "2026-12-12T23:29:45.998700",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "39bb282ea8084c54": {
+      "url": "https://jobs.ashbyhq.com/meridianlink/9bc92f42-7102-43e0-b8f6-a999c74dfc5f",
+      "title": "Sr. Product Manager - AI Products (FinTech) @ MeridianLink",
+      "company": "Meridianlink",
+      "first_seen": "2026-12-12T23:29:45.999024",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "34c3635df428ffd4": {
+      "url": "https://jobs.ashbyhq.com/shield/652205ff-1e7e-47ea-8b1d-fc0de0ada384",
+      "title": "Director, Enterprise Strategy and Operations (R5626)",
+      "company": "Shield",
+      "first_seen": "2026-12-12T23:29:45.999321",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "ac06285d462ac259": {
+      "url": "https://jobs.ashbyhq.com/gray%20swan%20ai/13a9f3c3-68ee-4c3a-b1fc-8a3ee617fca8",
+      "title": "Technical Program Manager @ Gray Swan AI",
+      "company": "Gray%20Swan%20Ai",
+      "first_seen": "2026-12-12T23:29:45.999615",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "e331dd69e0724e7b": {
+      "url": "https://jobs.ashbyhq.com/harmattan-ai/2744acdc-7db0-4189-9451-1b5495b61280",
+      "title": "Harmattan AI - Product Manager ISR & Strike",
+      "company": "Harmattan Ai",
+      "first_seen": "2026-12-12T23:29:45.999928",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "fe5fe2e05fe74b24": {
+      "url": "https://jobs.ashbyhq.com/mistral.ai/e3849558-a056-4077-822c-3fdaeca8a897",
+      "title": "Product Manager - Network @ Mistral",
+      "company": "Mistral.Ai",
+      "first_seen": "2026-12-12T23:29:46.000229",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "4c0baedc2611f69e": {
+      "url": "https://jobs.ashbyhq.com/coram-ai/ded0c97d-4e4e-432c-bb62-8749d7643a7d",
+      "title": "Coram AI - GTM Strategy & Operations Manager",
+      "company": "Coram Ai",
+      "first_seen": "2026-12-12T23:29:46.000516",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "55482ab2b42c7550": {
+      "url": "https://jobs.ashbyhq.com/generatorhealth/2b52d312-053b-4cf3-9cd0-3bbb84505ab8",
+      "title": "Clinical AI Specialist (Remote) @ Generator Health",
+      "company": "Generatorhealth",
+      "first_seen": "2026-12-12T23:29:46.000816",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "24038b532c4642d3": {
+      "url": "https://jobs.ashbyhq.com/reejig/593b883d-6e16-4f3f-a4cc-39fa5a7e7d6d",
+      "title": "Strategic Advisor, AI Work Design @ Reejig",
+      "company": "Reejig",
+      "first_seen": "2026-12-12T23:29:46.001134",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
     }
   },
-  "last_updated": "2026-12-08T19:53:25.948199",
+  "last_updated": "2026-12-12T23:29:46.002538",
   "metadata": {
     "version": "1.0",
     "description": "Tracks jobs that have been analyzed to avoid duplicates"

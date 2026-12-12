@@ -2,41 +2,6 @@
   "profile": "kartikey",
   "runs": [
     {
-      "timestamp": "2026-07-11T09:14:15.700525",
-      "trigger": "schedule",
-      "job_ids": [
-        "b9fa3ed697f02e14",
-        "c09c8e2c7c63850f",
-        "a43005955cdeefea",
-        "b02f947e564b1101",
-        "1d84cb1c3fd6800e",
-        "15469d6758544c91",
-        "6191ec627525f631",
-        "85d1169b55bb2613",
-        "55bc5fef0f17557f",
-        "79989a8c2988d63b",
-        "79989a8c2988d63b",
-        "ec662a8a40575629",
-        "f2bc2302305563ad",
-        "6d18fc80508bd185",
-        "1b8b4ab9cd4fd842",
-        "6e7a066cf1b9745c",
-        "9fa382b0bffe3562",
-        "aabc2e60a28d6f4c",
-        "d0ef4cb9d27d1efa",
-        "1d95adb07a8aa6ce",
-        "9871d4d69db4ff3c",
-        "8a6c1f4f302c6b1e",
-        "7594beb47beb2e8f",
-        "db26d419dfce3d07",
-        "4ac0cb322d410ab0"
-      ],
-      "jobs_in_results": 25,
-      "total_searched": 25,
-      "new_jobs_found": 25,
-      "jobs_analyzed": 25
-    },
-    {
       "timestamp": "2026-07-14T09:43:49.861932",
       "trigger": "schedule",
       "job_ids": [
@@ -838,7 +803,36 @@
       "total_searched": 10,
       "new_jobs_found": 10,
       "jobs_analyzed": 9
+    },
+    {
+      "timestamp": "2026-12-12T23:28:06.278834",
+      "trigger": "schedule",
+      "job_ids": [
+        "982ceea050f79426",
+        "9c91def620400d42",
+        "bf6efa40f90f60ec",
+        "218eacc877a54d4c",
+        "4b37d672e135bfdc",
+        "a0a9356df4d62b52",
+        "d051e82c5d6b1497",
+        "d2a358d049461880",
+        "5c38d512f23a6ef3",
+        "ed3bd5a0c747ebb2",
+        "1bc24abba2e027f8",
+        "39bb282ea8084c54",
+        "34c3635df428ffd4",
+        "ac06285d462ac259",
+        "e331dd69e0724e7b",
+        "fe5fe2e05fe74b24",
+        "4c0baedc2611f69e",
+        "55482ab2b42c7550",
+        "24038b532c4642d3"
+      ],
+      "jobs_in_results": 19,
+      "total_searched": 20,
+      "new_jobs_found": 20,
+      "jobs_analyzed": 19
     }
   ],
-  "last_updated": "2026-12-08T19:51:42.679164"
+  "last_updated": "2026-12-12T23:28:06.278834"
 }
