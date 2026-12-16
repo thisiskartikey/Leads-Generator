@@ -5247,7 +5247,7 @@
       "url": "https://jobs.ashbyhq.com/rula/63921243-2642-4417-b9bf-9c8671cb038f",
       "title": "Senior Product Designer - Patient Matching @ Rula",
       "company": "Rula",
-      "first_seen": "2026-12-12T23:31:04.658650",
+      "first_seen": "2026-12-16T03:20:01.110808",
       "fit_score": 0
     },
     "31f6012b63781bf8": {
@@ -5359,21 +5359,21 @@
       "url": "https://jobs.ashbyhq.com/dourolabs.xyz/2e4e9f49-aa77-4a54-b67e-51d6891a93dc",
       "title": "Senior Product Designer @ Douro Labs",
       "company": "Dourolabs.Xyz",
-      "first_seen": "2026-12-12T23:31:04.658899",
+      "first_seen": "2026-12-16T03:20:01.112012",
       "fit_score": 0
     },
     "e88cf64f7ed73ef2": {
       "url": "https://apply.workable.com/weatherbug/j/85D8DE2CE4",
       "title": "Lead Product Designer - WeatherBug",
       "company": "Weatherbug",
-      "first_seen": "2026-12-12T23:31:04.659347",
+      "first_seen": "2026-12-16T03:20:01.111776",
       "fit_score": 0
     },
     "d5f8e64470c175c0": {
       "url": "https://jobs.ashbyhq.com/frontera/8a7879c1-7a36-44d2-811d-4ed544c84d04",
       "title": "Product Designer, UI/UX - Contract @ Frontera",
       "company": "Frontera",
-      "first_seen": "2026-12-12T23:31:04.659565",
+      "first_seen": "2026-12-16T03:20:01.112249",
       "fit_score": 0
     },
     "0bdce52fb5bbdd39": {
@@ -5429,7 +5429,7 @@
       "url": "https://jobs.ashbyhq.com/workos/c15cd120-986e-4d9d-a66c-99ed7b389bf7",
       "title": "Product Designer - Agent Auth @ WorkOS",
       "company": "Workos",
-      "first_seen": "2026-12-12T23:31:04.662836",
+      "first_seen": "2026-12-16T03:20:01.111062",
       "fit_score": 0
     },
     "9175746da7454632": {
@@ -5452,7 +5452,42 @@
       "company": "Halter",
       "first_seen": "2026-12-12T23:31:04.663710",
       "fit_score": 0
+    },
+    "2d0cd0ee7ab7f5c9": {
+      "url": "https://jobs.lever.co/luxurypresence/7c474bc5-b6a3-4ed7-8a90-eda4228df54d",
+      "title": "Staff Product Designer, Design Systems",
+      "company": "Luxurypresence",
+      "first_seen": "2026-12-16T03:20:01.111329",
+      "fit_score": 0
+    },
+    "673605ea32040467": {
+      "url": "https://apply.workable.com/vividfront/j/551687025C",
+      "title": "Senior UI/UX Designer (Product Design) - VividFront",
+      "company": "Vividfront",
+      "first_seen": "2026-12-16T03:20:01.111552",
+      "fit_score": 0
+    },
+    "24d87fcd551a54c4": {
+      "url": "https://jobs.ashbyhq.com/reacher/79f48f68-b163-4a2f-8b8c-5fe3295aeee6",
+      "title": "Product Designer @ Reacher",
+      "company": "Reacher",
+      "first_seen": "2026-12-16T03:20:01.112470",
+      "fit_score": 0
+    },
+    "2eeaddf91d9f6c87": {
+      "url": "https://jobs.lever.co/weekdayworks/9d688ad1-9b46-4f9b-a5d4-738ab7e9b8a6",
+      "title": "UI UX Designer",
+      "company": "Weekdayworks",
+      "first_seen": "2026-12-16T03:20:01.112695",
+      "fit_score": 0
+    },
+    "cc2d5354c0eef6ee": {
+      "url": "https://jobs.lever.co/treering/a8780e21-e09c-4512-bbf9-01b350ce3262",
+      "title": "Senior UX Researcher",
+      "company": "Treering",
+      "first_seen": "2026-12-16T03:20:01.112916",
+      "fit_score": 0
     }
   },
-  "last_updated": "2026-12-12T23:31:04.665665"
+  "last_updated": "2026-12-16T03:20:01.113969"
 }

@@ -2,41 +2,6 @@
   "profile": "kartikey",
   "runs": [
     {
-      "timestamp": "2026-07-14T09:43:49.861932",
-      "trigger": "schedule",
-      "job_ids": [
-        "b9fa3ed697f02e14",
-        "9e2ea806f4b842b2",
-        "5863b6963a351272",
-        "c09c8e2c7c63850f",
-        "bc8a72c2e4edd5c7",
-        "6191ec627525f631",
-        "55bc5fef0f17557f",
-        "a43005955cdeefea",
-        "1d84cb1c3fd6800e",
-        "e085af290ff25b87",
-        "4ac0cb322d410ab0",
-        "6191ec627525f631",
-        "e085af290ff25b87",
-        "2ecf2f892cbbfd96",
-        "cd2e5457152b35ce",
-        "e58c060f18c91b86",
-        "1d95adb07a8aa6ce",
-        "55bc5fef0f17557f",
-        "1b8b4ab9cd4fd842",
-        "aabc2e60a28d6f4c",
-        "1869d930933016ec",
-        "a1ed001521c8e3e4",
-        "1d95adb07a8aa6ce",
-        "29e7c78cf83fbfda",
-        "454b8c480af1e36c"
-      ],
-      "jobs_in_results": 25,
-      "total_searched": 25,
-      "new_jobs_found": 25,
-      "jobs_analyzed": 25
-    },
-    {
       "timestamp": "2026-07-18T09:13:48.573421",
       "trigger": "schedule",
       "job_ids": [
@@ -832,7 +797,41 @@
       "total_searched": 20,
       "new_jobs_found": 20,
       "jobs_analyzed": 19
+    },
+    {
+      "timestamp": "2026-12-16T03:17:25.562099",
+      "trigger": "schedule",
+      "job_ids": [
+        "5086f175c79cab3c",
+        "bf6efa40f90f60ec",
+        "d2a358d049461880",
+        "218eacc877a54d4c",
+        "255e37f929d72505",
+        "ffec1a0664b71e83",
+        "dbe1edb5258a34ed",
+        "5c38d512f23a6ef3",
+        "8eba88c2a133996f",
+        "3b940d6d03544c5b",
+        "3b940d6d03544c5b",
+        "cedb7e4702a9d541",
+        "2aef4e221b0a4921",
+        "83e055f9582db11d",
+        "9cbd96ba3e3023bf",
+        "1d8282b7eeccbfd7",
+        "89f822050019da48",
+        "1d6b4b214c682c98",
+        "fbc00b99873aaa04",
+        "ac06285d462ac259",
+        "4c0baedc2611f69e",
+        "24038b532c4642d3",
+        "1bc24abba2e027f8",
+        "744e91c17b189a8a"
+      ],
+      "jobs_in_results": 24,
+      "total_searched": 25,
+      "new_jobs_found": 25,
+      "jobs_analyzed": 24
     }
   ],
-  "last_updated": "2026-12-12T23:28:06.278834"
+  "last_updated": "2026-12-16T03:17:25.562099"
 }

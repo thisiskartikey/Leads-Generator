@@ -6652,7 +6652,7 @@
       "url": "https://jobs.ashbyhq.com/benchling/89a58a83-82ee-4d9f-8d9d-a8056af04531",
       "title": "AI GTM Specialist, Model Hub @ Benchling",
       "company": "Benchling",
-      "first_seen": "2026-12-12T23:29:45.996293",
+      "first_seen": "2026-12-16T03:18:50.056304",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6676,7 +6676,7 @@
       "url": "https://jobs.ashbyhq.com/cogent-security/186881f5-4048-4302-90b5-61422b51e9ac",
       "title": "Senior Product Manager, AI Platform @ Cogent Security",
       "company": "Cogent Security",
-      "first_seen": "2026-12-12T23:29:45.996593",
+      "first_seen": "2026-12-16T03:18:50.056938",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6796,7 +6796,7 @@
       "url": "https://jobs.ashbyhq.com/lilt-corporate/6b604904-a44a-4ff1-8670-212cac109f65",
       "title": "Director of Delivery, Applied AI @ LILT",
       "company": "Lilt Corporate",
-      "first_seen": "2026-12-12T23:29:45.997766",
+      "first_seen": "2026-12-16T03:18:50.056622",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6804,7 +6804,7 @@
       "url": "https://jobs.ashbyhq.com/Replicant/2eb03584-5172-4972-8223-d804f820a4d9",
       "title": "Staff Product Manager @ Replicant",
       "company": "Replicant",
-      "first_seen": "2026-12-12T23:29:45.998098",
+      "first_seen": "2026-12-16T03:18:50.057995",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6820,7 +6820,7 @@
       "url": "https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
       "title": "Risk Discovery Analyst, Agentic Risks @ OpenAI",
       "company": "Openai",
-      "first_seen": "2026-12-12T23:29:45.998700",
+      "first_seen": "2026-12-16T03:18:50.062701",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6844,7 +6844,7 @@
       "url": "https://jobs.ashbyhq.com/gray%20swan%20ai/13a9f3c3-68ee-4c3a-b1fc-8a3ee617fca8",
       "title": "Technical Program Manager @ Gray Swan AI",
       "company": "Gray%20Swan%20Ai",
-      "first_seen": "2026-12-12T23:29:45.999615",
+      "first_seen": "2026-12-16T03:18:50.061761",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6868,7 +6868,7 @@
       "url": "https://jobs.ashbyhq.com/coram-ai/ded0c97d-4e4e-432c-bb62-8749d7643a7d",
       "title": "Coram AI - GTM Strategy & Operations Manager",
       "company": "Coram Ai",
-      "first_seen": "2026-12-12T23:29:46.000516",
+      "first_seen": "2026-12-16T03:18:50.062072",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     },
@@ -6884,12 +6884,132 @@
       "url": "https://jobs.ashbyhq.com/reejig/593b883d-6e16-4f3f-a4cc-39fa5a7e7d6d",
       "title": "Strategic Advisor, AI Work Design @ Reejig",
       "company": "Reejig",
-      "first_seen": "2026-12-12T23:29:46.001134",
+      "first_seen": "2026-12-16T03:18:50.062401",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "5086f175c79cab3c": {
+      "url": "https://jobs.ashbyhq.com/SlingshotAI/6acecb82-206a-46d4-b865-8904a054b937",
+      "title": "Product Manager, AI @ Slingshot AI",
+      "company": "Slingshotai",
+      "first_seen": "2026-12-16T03:18:50.055947",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "255e37f929d72505": {
+      "url": "https://jobs.ashbyhq.com/stack-ai/1470e145-7c97-457a-86fc-b41bff881fe7",
+      "title": "Product Manager @ StackAI",
+      "company": "Stack Ai",
+      "first_seen": "2026-12-16T03:18:50.057264",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "ffec1a0664b71e83": {
+      "url": "https://jobs.ashbyhq.com/cribl/d34c45c4-0e5b-41dc-9b6d-007d8ba509f9",
+      "title": "Staff GTM AI Product Manager @ Cribl",
+      "company": "Cribl",
+      "first_seen": "2026-12-16T03:18:50.057570",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "dbe1edb5258a34ed": {
+      "url": "https://jobs.ashbyhq.com/axelera/fbf534ab-87da-4ed2-8578-35bc8e9ef0ac",
+      "title": "Product Manager/Director - AI Inference Accelerators",
+      "company": "Axelera",
+      "first_seen": "2026-12-16T03:18:50.057783",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "8eba88c2a133996f": {
+      "url": "https://jobs.ashbyhq.com/vegatech/71267a0b-7940-496c-b177-f2391fd82632",
+      "title": "Senior Product Manager, AI/Automation @ Vega",
+      "company": "Vegatech",
+      "first_seen": "2026-12-16T03:18:50.058261",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "3b940d6d03544c5b": {
+      "url": "https://jobs.ashbyhq.com/conduitai/716ba49f-fca5-47d9-925b-3f9dca2e7fea",
+      "title": "Agent Product Manager @ Conduit AI",
+      "company": "Conduitai",
+      "first_seen": "2026-12-16T03:18:50.058935",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "cedb7e4702a9d541": {
+      "url": "https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11",
+      "title": "AI Deployment Analyst @ Silna Health",
+      "company": "Silnahealth.Com",
+      "first_seen": "2026-12-16T03:18:50.059275",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "2aef4e221b0a4921": {
+      "url": "https://jobs.ashbyhq.com/openai/77cb72c4-04ad-448e-bc1f-836c314f13e8",
+      "title": "Quantitative Intelligence Analyst, Agentic Risks @ OpenAI",
+      "company": "Openai",
+      "first_seen": "2026-12-16T03:18:50.059588",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "83e055f9582db11d": {
+      "url": "https://jobs.ashbyhq.com/meridianlink/b7d0d877-bea3-4b39-96c4-b60e0c143b6e",
+      "title": "Product Manager - AI Assistant (FinTech) @ MeridianLink",
+      "company": "Meridianlink",
+      "first_seen": "2026-12-16T03:18:50.059888",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "9cbd96ba3e3023bf": {
+      "url": "https://jobs.ashbyhq.com/axelera/764ba33a-a735-466d-8a18-9b5d59a4e5c8",
+      "title": "Product Marketing Director - AI Infrastructure & Enterprise",
+      "company": "Axelera",
+      "first_seen": "2026-12-16T03:18:50.060213",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "1d8282b7eeccbfd7": {
+      "url": "https://jobs.ashbyhq.com/glia/67c7f59d-1901-40ee-85a4-c2f7d99eb092?utm_data=hiring.lat",
+      "title": "Senior Associate, AI Consultant @ Glia",
+      "company": "Glia",
+      "first_seen": "2026-12-16T03:18:50.060522",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "89f822050019da48": {
+      "url": "https://jobs.ashbyhq.com/openai/b18fb9e0-a892-4ae5-a828-92daaaf12a3c",
+      "title": "Account Director, AI Natives & Startups | Expansion - UKI",
+      "company": "Openai",
+      "first_seen": "2026-12-16T03:18:50.060820",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "1d6b4b214c682c98": {
+      "url": "https://jobs.ashbyhq.com/scale%20army%20careers/640f8021-d913-44c8-a937-e0965c1c2990",
+      "title": "AI Implementation & Transformation Specialist",
+      "company": "Scale%20Army%20Careers",
+      "first_seen": "2026-12-16T03:18:50.061125",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "fbc00b99873aaa04": {
+      "url": "https://jobs.ashbyhq.com/maya-htt/1fa8d0ef-6410-48d1-bbb0-e46cf2a3af69",
+      "title": "Maya HTT - Physics AI & Engineering Simulation",
+      "company": "Maya Htt",
+      "first_seen": "2026-12-16T03:18:50.061457",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
+    },
+    "744e91c17b189a8a": {
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/298ceda0-9cc4-4fd9-871e-0994e298f32b",
+      "title": "Director, Customer Success - Public Sector @ Abnormal.ai",
+      "company": "Abnormal.Ai",
+      "first_seen": "2026-12-16T03:18:50.063024",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
     }
   },
-  "last_updated": "2026-12-12T23:29:46.002538",
+  "last_updated": "2026-12-16T03:18:50.064738",
   "metadata": {
     "version": "1.0",
     "description": "Tracks jobs that have been analyzed to avoid duplicates"
