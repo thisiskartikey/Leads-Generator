@@ -7007,9 +7007,17 @@
       "first_seen": "2026-12-16T03:18:50.063024",
       "ai_fit_score": 0,
       "sustainability_fit_score": 0
+    },
+    "f456bdfebe0b24a5": {
+      "url": "https://jobs.ashbyhq.com/simile/5e7d7e4d-7a66-45be-9ad5-cfeeae9e19ad",
+      "title": "Product Manager - Data Products @ Simile",
+      "company": "Simile",
+      "first_seen": "2026-12-19T13:41:34.368133",
+      "ai_fit_score": 0,
+      "sustainability_fit_score": 0
     }
   },
-  "last_updated": "2026-12-16T03:18:50.064738",
+  "last_updated": "2026-12-19T13:41:34.368830",
   "metadata": {
     "version": "1.0",
     "description": "Tracks jobs that have been analyzed to avoid duplicates"

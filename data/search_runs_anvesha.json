@@ -2,40 +2,6 @@
   "profile": "anvesha",
   "runs": [
     {
-      "timestamp": "2026-07-28T10:21:17.639483",
-      "trigger": "schedule",
-      "job_ids": [
-        "02d625516a039072",
-        "9c555c99d0daa8a7",
-        "ec42436b6409aa72",
-        "f2fae2c0777c99fa",
-        "f53f1900e09ea427",
-        "e64c377e0787ec7a",
-        "1427916c0230354b",
-        "edc338bbe2fa71ed",
-        "0f804fb0d9ab89f4",
-        "70754f5c5460f65e",
-        "71bbc8c899320c08",
-        "eee817fb8288b2de",
-        "7a4298fdd7a01936",
-        "0f276788b65a85f9",
-        "fb36d162fd664ee8",
-        "960bef7508649351",
-        "6c8672bc68b95641",
-        "c7b32ef6a8731b11",
-        "7d90d6dc12632870",
-        "f212343fb30f8f0c",
-        "600c0cc07705646c",
-        "6d2ac233ba6d8306",
-        "7d90d6dc12632870",
-        "4171e94778770ff2"
-      ],
-      "jobs_in_results": 24,
-      "total_searched": 25,
-      "new_jobs_found": 25,
-      "jobs_analyzed": 24
-    },
-    {
       "timestamp": "2026-08-01T09:47:48.895877",
       "trigger": "schedule",
       "job_ids": [
@@ -826,7 +792,37 @@
       "total_searched": 10,
       "new_jobs_found": 10,
       "jobs_analyzed": 10
+    },
+    {
+      "timestamp": "2026-12-19T13:41:34.388124",
+      "trigger": "schedule",
+      "job_ids": [
+        "17bc17ba0d102479",
+        "e2bedd0e5289af1a",
+        "d5f8e64470c175c0",
+        "9bccad437eabcfa8",
+        "e88cf64f7ed73ef2",
+        "8903c3099b57dd34",
+        "d8418ca257076df3",
+        "673605ea32040467",
+        "4942f554ca738741",
+        "2d0cd0ee7ab7f5c9",
+        "190f0d1dc835b5c5",
+        "220080e63c855488",
+        "ec40744a87bc69b9",
+        "24d87fcd551a54c4",
+        "2bf10a6947c86bb9",
+        "d493315f7f43a17b",
+        "90e04c7cc89568f6",
+        "ac33a145386bc49e",
+        "6343d3c1866506a6",
+        "4dddc8e56bf3c943"
+      ],
+      "jobs_in_results": 20,
+      "total_searched": 20,
+      "new_jobs_found": 20,
+      "jobs_analyzed": 20
     }
   ],
-  "last_updated": "2026-12-16T03:18:50.098667"
+  "last_updated": "2026-12-19T13:41:34.388124"
 }
